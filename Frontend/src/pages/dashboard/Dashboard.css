@@ -1,0 +1,151 @@
+
+/* Main dashboard layout */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #046a50;
+}
+
+/* Main content */
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    margin-left: 250px;
+    padding: 40px;
+    box-sizing: border-box;
+    background-color: #046a50;
+}
+
+/* Welcome heading */
+.dashboard-main h1 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-subtitle {
+    color: #d5e9e1;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Academic profile */
+.dashboard-profile {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #f8f9f5;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-profile h2 {
+    color: #046a50;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.dashboard-profile p {
+    color: #465149;
+    font-size: 15px;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+/* Subjects */
+.dashboard-subjects {
+    margin-top: 35px;
+}
+
+.dashboard-subjects h2 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Subject grid */
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.subject-card {
+    padding: 24px;
+    background-color: #f8f9f5;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card p {
+    color: #046a50;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.subject-card h3 {
+    color: #29352e;
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Loading and errors */
+.dashboard-main > p {
+    color: #ffffff;
+}
+
+.dashboard-error {
+    color: #ffe0e0 !important;
+    background-color: rgba(180, 30, 30, 0.2);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .subject-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-main {
+        padding: 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .dashboard-layout {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    .dashboard-main {
+        width: 100%;
+        flex: 1;
+        min-height: calc(100vh - 64px);
+        margin-left: 0;
+        padding: 24px 18px;
+        box-sizing: border-box;
+    }
+
+    .dashboard-main h1 {
+        font-size: 25px;
+    }
+
+    .subject-grid {
+        grid-template-columns: 1fr;
+    }
+}

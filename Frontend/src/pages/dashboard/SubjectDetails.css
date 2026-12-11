@@ -1,0 +1,369 @@
+
+/* =====================================
+   SUBJECT DETAILS LAYOUT
+===================================== */
+
+.subject-details-layout {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    width: 100%;
+    background: #046a50;
+}
+
+.subject-details-main {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    margin-left: 250px;
+    padding: 40px;
+    box-sizing: border-box;
+    background: #046a50;
+}
+
+/* Back button */
+
+.back-to-subjects {
+    background: transparent;
+    border: none;
+    color: #e0eee8;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 35px;
+}
+
+.back-to-subjects:hover {
+    color: white;
+}
+
+/* Subject header */
+
+.subject-detail-header {
+    margin-bottom: 35px;
+}
+
+.detail-eyebrow {
+    color: #b8d8ca;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.detail-subject-code {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #e4f0e9;
+    color: #046a50;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.subject-detail-header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 18px 0 10px;
+    overflow-wrap: anywhere;
+}
+
+.subject-detail-header > p:last-child {
+    color: #d5e9e1;
+    line-height: 1.6;
+}
+
+.detail-message {
+    color: white;
+}
+
+.detail-error {
+    color: #ffe0e0;
+}
+
+/* =====================================
+   RESOURCE SECTION
+===================================== */
+
+.subject-resource-section {
+    margin-top: 35px;
+}
+
+.resource-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.resource-section-heading h2 {
+    color: #f8f9f5;
+    font-size: 24px;
+    margin: 0 0 7px;
+}
+
+.resource-section-heading p {
+    color: #d5e5df;
+    margin: 0;
+}
+
+/* Resource cards */
+
+.subject-resource-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.resource-card {
+    min-width: 0;
+    background: #f8f9f5;
+    padding: 24px;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.resource-icon {
+    font-size: 25px;
+    color: #046a50;
+}
+
+.resource-card h2 {
+    color: #174d3e;
+    font-size: 19px;
+    margin: 12px 0 8px;
+}
+
+.resource-card > p {
+    color: #66756e;
+    line-height: 1.6;
+}
+
+.resource-count {
+    display: inline-block;
+    color: #046a50;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 8px 0 15px;
+}
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.resource-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #dce5df;
+    border-radius: 9px;
+    background: white;
+    min-width: 0;
+}
+
+.resource-item-info {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.resource-item-info strong {
+    display: block;
+    color: #174d3e;
+    overflow-wrap: anywhere;
+}
+
+.resource-item-info p {
+    color: #66756e;
+    font-size: 14px;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.resource-item-info span {
+    color: #89948e;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.resource-open-button {
+    flex-shrink: 0;
+    background: #046a50;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.resource-open-button:hover {
+    background: #034f3c;
+}
+
+.empty-resource {
+    color: #d5e5df;
+    margin-top: 12px;
+}
+
+/* =====================================
+   VIDEO LECTURES
+===================================== */
+
+.subject-videos-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.videos-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.videos-heading h2 {
+    color: #f8f9f5;
+    font-size: 26px;
+    margin: 8px 0;
+}
+
+.videos-heading p {
+    color: #d5e5df;
+    margin: 0;
+}
+
+.video-count {
+    background: #f8f9f5;
+    color: #046a50;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Video grid */
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.video-card {
+    min-width: 0;
+    background: #f8f9f5;
+    border-radius: 12px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+
+.video-card-icon {
+    color: #046a50;
+    font-size: 25px;
+}
+
+.video-card h3 {
+    color: #174d3e;
+    margin: 12px 0 8px;
+    overflow-wrap: anywhere;
+}
+
+.video-card p {
+    color: #66756e;
+    line-height: 1.5;
+}
+
+.video-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #046a50;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.video-card a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+    .subject-details-main {
+        padding: 30px;
+    }
+
+    .videos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 800px) {
+    .subject-details-layout {
+        flex-direction: column;
+        width: 100%;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    .subject-details-main {
+        display: block;
+        width: 100%;
+        flex: 1;
+        min-width: 0;
+        min-height: calc(100vh - 64px);
+        margin-left: 0;
+        padding: 24px;
+        box-sizing: border-box;
+    }
+
+    .subject-resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-detail-header h1 {
+        font-size: 28px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 500px) {
+    .subject-details-main {
+        padding: 20px 14px;
+    }
+
+    .subject-detail-header h1 {
+        font-size: 25px;
+    }
+
+    .resource-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .resource-open-button {
+        align-self: flex-start;
+    }
+
+    .videos-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,32 @@
+.add-video-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #046a50;
+}
+
+.add-video-page {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    margin-left: 250px;
+    padding: 40px;
+    box-sizing: border-box;
+    background: #046a50;
+}
+
+.add-video-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+@media (max-width: 800px) {
+    .add-video-layout {
+        display: block;
+    }
+
+    .add-video-page {
+        margin-left: 0;
+        padding: 24px;
+    }
+}

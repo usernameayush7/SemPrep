@@ -1,0 +1,200 @@
+
+.about-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 50px 40px;
+    background: #046a50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.about-card {
+    width: 100%;
+    max-width: 760px;
+    padding: 45px;
+    background: #f8f9f5;
+    border-radius: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.12);
+}
+
+.about-label {
+    color: #046a50;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* Profile */
+
+.about-profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-profile-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 5px solid #e1eee8;
+    flex-shrink: 0;
+}
+
+.about-profile-info h1 {
+    color: #1c2922;
+    font-size: 34px;
+    margin: 0 0 8px;
+}
+
+.about-profile-info h2 {
+    color: #046a50;
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.about-role {
+    color: #78837b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Divider */
+
+.about-divider {
+    height: 1px;
+    background: #e1e8e2;
+    margin: 30px 0;
+}
+
+/* Description */
+
+.about-description {
+    color: #59645d;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+/* Social links */
+
+.about-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.linkedin-button,
+.github-star-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 19px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.linkedin-button {
+    background: #0a66c2;
+    color: white;
+}
+
+.linkedin-button:hover {
+    background: #084e96;
+    transform: translateY(-2px);
+}
+
+.linkedin-button span {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.github-star-button {
+    background: #046a50;
+    color: white;
+}
+
+.github-star-button:hover {
+    background: #034d3b;
+    transform: translateY(-2px);
+}
+
+.github-star-button span {
+    font-size: 20px;
+}
+
+/* Footer */
+
+.about-footer {
+    margin-top: 35px;
+    color: #89928b;
+    font-size: 13px;
+}
+
+/* Tablet */
+
+@media (max-width: 700px) {
+    .about-page {
+        padding: 30px 20px;
+    }
+
+    .about-card {
+        padding: 30px;
+    }
+
+    .about-profile-image {
+        width: 120px;
+        height: 120px;
+    }
+
+    .about-profile-info h1 {
+        font-size: 28px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+    .about-page {
+        padding: 20px 14px;
+    }
+
+    .about-card {
+        padding: 24px 20px;
+    }
+
+    .about-profile {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .about-profile-image {
+        width: 125px;
+        height: 125px;
+    }
+
+    .about-profile-info h1 {
+        font-size: 27px;
+    }
+
+    .about-social-links {
+        flex-direction: column;
+    }
+
+    .linkedin-button,
+    .github-star-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
