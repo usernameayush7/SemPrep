@@ -1,7 +1,7 @@
 
 import PYQ from "../models/PYQ.js";
 import Subject from "../models/Subject.js";
-import imagekit from "../config/imagekit.js";
+import imagekit from "../config/imageKit.js";
 import { toFile } from "@imagekit/nodejs";
 
 // 1. UPLOAD PYQ (ADMIN)

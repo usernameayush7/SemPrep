@@ -16,7 +16,7 @@ import errorMiddleware from "./middleware/errorMiddleware.js";
 import videoResourceRoutes from "./routes/videoResourceRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
 import resourceRoutes from "./routes/resourceRoutes.js";
-import CommunityRoutes from "./routes/communityRoutes.js";
+
 
 
 const app = express();
@@ -57,7 +57,6 @@ app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/videos", videoResourceRoutes);
 app.use("/api/admin", adminRoutes);
 app.use("/api/resources", resourceRoutes);
-app.use("/api/community", CommunityRoutes);
 
 app.use(errorMiddleware);
 export default app;
