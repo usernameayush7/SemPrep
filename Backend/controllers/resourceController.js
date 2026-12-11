@@ -1,6 +1,6 @@
 
 import mongoose from "mongoose";
-import imagekit from "../config/imagekit.js";
+import imagekit from "../config/imageKit.js";
 import Resource from "../models/Resource.js";
 import Subject from "../models/Subject.js";
 
