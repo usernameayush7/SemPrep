@@ -1,7 +1,7 @@
 
 import Note from "../models/Note.js";
 import Subject from "../models/Subject.js";
-import imagekit from "../config/imagekit.js";
+import imagekit from "../config/imageKit.js";
 import { toFile } from "@imagekit/nodejs";
 
 export const getMyNotes = async (req, res) => {
