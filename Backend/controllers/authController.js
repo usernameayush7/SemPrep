@@ -24,7 +24,7 @@ export const registerUser = async (req, res) => {
             });
         }
 
-        // 3. Check whether the email already exists
+        // 3. Check whether email already exists
         const existingUser = await User.findOne({
             email: email.toLowerCase().trim()
         });
@@ -36,17 +36,17 @@ export const registerUser = async (req, res) => {
             });
         }
 
-        // 4. Hash the password
+        // 4. Hash password
         const hashedPassword = await bcrypt.hash(password, 12);
 
-        // 5. Create the user
+        // 5. Create user
         const user = await User.create({
             name,
             email: email.toLowerCase().trim(),
             password: hashedPassword
         });
 
-        // 6. Generate login token
+        // 6. Generate authentication token
         generateToken(res, user._id);
 
         // 7. Send response
@@ -72,9 +72,18 @@ export const registerUser = async (req, res) => {
     }
 };
 
+
+// LOGIN STUDENT
 export const loginUser = async (req, res) => {
     try {
         const { email, password } = req.body;
+
+        if (!email || !password) {
+            return res.status(400).json({
+                success: false,
+                message: "Email and password are required."
+            });
+        }
 
         const user = await User.findOne({
             email: email.toLowerCase().trim()
@@ -99,6 +108,7 @@ export const loginUser = async (req, res) => {
             });
         }
 
+        // Generate authentication token
         generateToken(res, user._id);
 
         return res.status(200).json({
@@ -124,12 +134,14 @@ export const loginUser = async (req, res) => {
 };
 
 
+// LOGOUT STUDENT
 export const logoutUser = (req, res) => {
     res.cookie("jwt", "", {
         httpOnly: true,
         expires: new Date(0),
         secure: process.env.NODE_ENV === "production",
-        sameSite: "lax"
+        sameSite:
+            process.env.NODE_ENV === "production" ? "none" : "lax"
     });
 
     return res.status(200).json({
@@ -138,6 +150,8 @@ export const logoutUser = (req, res) => {
     });
 };
 
+
+// GET LOGGED-IN STUDENT
 export const getMe = async (req, res) => {
     return res.status(200).json({
         success: true,
@@ -155,4 +169,3 @@ export const getMe = async (req, res) => {
         }
     });
 };
-
